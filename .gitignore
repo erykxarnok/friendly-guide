@@ -1,0 +1,39 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# next.js
+.next/
+out/
+next-env.d.ts
+
+# testing
+coverage/
+playwright-report/
+test-results/
+blob-report/
+
+# env — never commit real secrets
+.env
+.env.*
+!.env.example
+
+# supabase local state
+supabase/.temp/
+supabase/.branches/
+
+# misc
+.DS_Store
+*.pem
+*.log
+*.tsbuildinfo
+.vercel
+
+# local tooling config (may carry a project reference); not part of the app
+.mcp.json
+
+# design-taste-frontend skill working folder (Chrome profiles, shots)
+.taste-skill/
+
+# Hallmark design-lint working files (screenshots, before/after records)
+.hallmark/

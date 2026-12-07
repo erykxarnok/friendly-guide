@@ -1,0 +1,13 @@
+.next
+node_modules
+pnpm-lock.yaml
+playwright-report
+test-results
+supabase/.temp
+
+# Vendored / tool-managed (keep byte-identical to upstream)
+.claude/skills
+skills-lock.json
+.mcp.json
+
+.hallmark/
